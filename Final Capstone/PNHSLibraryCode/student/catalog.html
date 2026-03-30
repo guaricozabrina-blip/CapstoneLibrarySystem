@@ -32,25 +32,32 @@
                     <p>Find your next favorite read</p>
                 </div>
             </div>
-            <div class="topbar-actions">
+            <div class="topbar-right">
+                <div class="user-profile">
+                    <div class="avatar-circle">Z</div>
+                    <div class="user-info">
+                        <span class="user-name">Zabrina</span>
+                        <span class="user-role">Student</span>
+                    </div>
+                </div>
                 <a href="../index.html" class="btn-logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
             </div>
         </header>
 
         <div class="content-body">
-            <div class="search-container">
-                <i class="fas fa-search search-icon"></i>
-                <input type="text" placeholder="Search books by title, author, or ISBN..." class="search-input">
+            <div class="search-input-wrapper" style="margin-bottom: 30px;">
+                <i class="fas fa-search"></i>
+                <input type="text" id="catalogSearch" placeholder="Search books by title, author, or ISBN...">
             </div>
 
-            <div class="catalog-grid">
-                <div class="book-card-alt">
-                    <div class="book-cover color-teal">
-                        <i class="fas fa-book"></i>
+            <div class="catalog-grid" id="catalogGrid">
+                <div class="book-card-alt" data-title="Calculus">
+                    <div class="book-cover color-orange">
+                        <i class="fas fa-square-root-alt"></i>
                     </div>
                     <div class="book-info-alt">
-                        <h3>Pride and Prejudice</h3>
-                        <p class="author">Jane Austen</p>
+                        <h3>Calculus: Early Transcendentals</h3>
+                        <p class="author">James Stewart</p>
                         <div class="book-footer-alt">
                             <span class="isbn"><i class="fas fa-qrcode"></i> QR-101</span>
                             <span class="status-pill available">AVAILABLE</span>
@@ -58,13 +65,13 @@
                     </div>
                 </div>
 
-                <div class="book-card-alt">
-                    <div class="book-cover color-green">
-                        <i class="fas fa-book"></i>
+                <div class="book-card-alt" data-title="Physics">
+                    <div class="book-cover color-blue">
+                        <i class="fas fa-atom"></i>
                     </div>
                     <div class="book-info-alt">
-                        <h3>The Catcher in the Rye</h3>
-                        <p class="author">J.D. Salinger</p>
+                        <h3>Physics: Principles with Applications</h3>
+                        <p class="author">Douglas C. Giancoli</p>
                         <div class="book-footer-alt">
                             <span class="isbn"><i class="fas fa-qrcode"></i> QR-102</span>
                             <span class="status-pill available">AVAILABLE</span>
@@ -72,29 +79,71 @@
                     </div>
                 </div>
 
-                <div class="book-card-alt">
+                <div class="book-card-alt" data-title="Chemistry">
                     <div class="book-cover color-maroon">
-                        <i class="fas fa-book"></i>
+                        <i class="fas fa-flask"></i>
                     </div>
                     <div class="book-info-alt">
-                        <h3>Moby Dick</h3>
-                        <p class="author">Herman Melville</p>
+                        <h3>Chemistry: The Central Science</h3>
+                        <p class="author">Brown & LeMay</p>
                         <div class="book-footer-alt">
                             <span class="isbn"><i class="fas fa-qrcode"></i> QR-103</span>
+                            <span class="status-pill available">AVAILABLE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card-alt" data-title="Biology">
+                    <div class="book-cover color-green">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <div class="book-info-alt">
+                        <h3>Campbell Biology</h3>
+                        <p class="author">Jane B. Reece et al.</p>
+                        <div class="book-footer-alt">
+                            <span class="isbn"><i class="fas fa-qrcode"></i> QR-104</span>
                             <span class="status-pill borrowed">BORROWED</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="book-card-alt">
-                    <div class="book-cover color-orange">
-                        <i class="fas fa-book"></i>
+                <div class="book-card-alt" data-title="English Literature">
+                    <div class="book-cover color-teal">
+                        <i class="fas fa-book-open"></i>
                     </div>
                     <div class="book-info-alt">
-                        <h3>The Great Gatsby</h3>
-                        <p class="author">F. Scott Fitzgerald</p>
+                        <h3>To Kill a Mockingbird</h3>
+                        <p class="author">Harper Lee</p>
                         <div class="book-footer-alt">
-                            <span class="isbn"><i class="fas fa-qrcode"></i> QR-104</span>
+                            <span class="isbn"><i class="fas fa-qrcode"></i> QR-105</span>
+                            <span class="status-pill available">AVAILABLE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card-alt" data-title="World History">
+                    <div class="book-cover color-gold">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="book-info-alt">
+                        <h3>World History: Patterns of Interaction</h3>
+                        <p class="author">McDougal Littell</p>
+                        <div class="book-footer-alt">
+                            <span class="isbn"><i class="fas fa-qrcode"></i> QR-106</span>
+                            <span class="status-pill available">AVAILABLE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card-alt" data-title="Programming">
+                    <div class="book-cover color-purple">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="book-info-alt">
+                        <h3>Introduction to Computer Science</h3>
+                        <p class="author">David J. Evans</p>
+                        <div class="book-footer-alt">
+                            <span class="isbn"><i class="fas fa-qrcode"></i> QR-107</span>
                             <span class="status-pill available">AVAILABLE</span>
                         </div>
                     </div>
@@ -108,6 +157,20 @@
             document.getElementById('sidebar').classList.toggle('collapsed');
             document.getElementById('mainContent').classList.toggle('expanded');
         }
+
+        // Search functionality
+        const catalogSearch = document.getElementById('catalogSearch');
+        const bookCards = document.querySelectorAll('.book-card-alt');
+
+        catalogSearch.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            bookCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const author = card.querySelector('.author').textContent.toLowerCase();
+                const matches = title.includes(searchTerm) || author.includes(searchTerm);
+                card.style.display = matches ? '' : 'none';
+            });
+        });
     </script>
 </body>
 </html>

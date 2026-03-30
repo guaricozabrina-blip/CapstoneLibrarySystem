@@ -37,8 +37,11 @@
             
             <div class="topbar-right">
                 <div class="user-profile">
-                    <span>Admin Librarian</span>
                     <div class="avatar-circle">LI</div>
+                    <div class="user-info">
+                        <span class="user-name">Librarian</span>
+                        <span class="user-role">Staff</span>
+                    </div>
                 </div>
                 <a href="../index.html?logout=true" class="btn-logout">
                     <i class="fas fa-sign-out-alt"></i> Logout
@@ -73,17 +76,15 @@
 
             <div class="table-container">
                 <div class="table-header">
-                    <h3>Recent Borrowers</h3>
-                    <div class="header-actions">
-                        <div class="search-input-wrapper">
-                            <i class="fas fa-search"></i>
-                            <input type="text" id="tableSearch" placeholder="Search students or books...">
-                        </div>
-                        <button class="btn-new-transaction" id="openScannerBtn">
-                            <i class="fas fa-plus"></i> New Transaction
-                        </button>
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="tableSearch" placeholder="Search students or books...">
                     </div>
+                    <button class="btn-new-transaction" id="openScannerBtn">
+                        <i class="fas fa-plus"></i> New Transaction
+                    </button>
                 </div>
+                <h3 style="margin-bottom: 15px; margin-top: 20px;">Recent Borrowers</h3>
 
                 <table>
                     <thead>
@@ -97,24 +98,14 @@
                     </thead>
                     <tbody id="borrowerTable">
                         <tr>
-                            <td>
-                                <div class="student-cell">
-                                    <img src="https://ui-avatars.com/api/?name=Zabrina+Guarico&background=random" alt="">
-                                    Zabrina Guarico
-                                </div>
-                            </td>
+                            <td>Zabrina Guarico</td>
                             <td>Software Engineering</td>
                             <td>Mar 30, 2026</td>
                             <td><span class="badge due-badge">Pending</span></td>
                             <td><button class="action-btn"><i class="fas fa-ellipsis-h"></i></button></td>
                         </tr>
                         <tr>
-                            <td>
-                                <div class="student-cell">
-                                    <img src="https://ui-avatars.com/api/?name=John+Maxwell&background=random" alt="">
-                                    John Maxwell
-                                </div>
-                            </td>
+                            <td>John Maxwell</td>
                             <td>Clean Code</td>
                             <td>Apr 02, 2026</td>
                             <td><span class="badge active-badge">Returned</span></td>
