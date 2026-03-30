@@ -218,6 +218,18 @@ body {
     z-index: 999;
 }
 
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.topbar-left h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+}
+
 .topbar-right {
     display: flex;
     align-items: center;
